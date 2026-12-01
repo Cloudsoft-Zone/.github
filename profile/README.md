@@ -100,12 +100,12 @@ mysql> SELECT DATABASE(), CURRENT_USER(), @@version;
 ## Latest guides
 
 <!-- latest:start -->
+- [Expand and contract database migrations: safe deployment with live writers](https://www.cloudsoftzone.com/blog/expand-and-contract-database-migrations-safe-deployment?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
+- [Check your DNS resolvers before the old root key is revoked (11 January 2027)](https://www.cloudsoftzone.com/blog/dns-root-key-revocation-resolver-check?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [Database backup restore tests: prove recovery before an outage](https://www.cloudsoftzone.com/blog/database-backup-restore-tests-recovery-evidence?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [Midjourney for business images: plans, rights and limits](https://www.cloudsoftzone.com/blog/midjourney-business-plans-rights?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
 - [MySQL backup strategies: full, incremental and point-in-time recovery chains](https://www.cloudsoftzone.com/blog/mysql-backup-strategies-full-incremental-point-in-time?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [Apple EU App Store rules: payments, fees and distribution](https://www.cloudsoftzone.com/blog/apple-eu-app-store-rules-payments?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Business Technology
-- [Prevent duplicate queue jobs: durable admission and payment webhook recovery](https://www.cloudsoftzone.com/blog/prevent-duplicate-queue-jobs-payment-webhook-recovery?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
-- [CodeIgniter 4.7.6 security release: what to patch and how](https://www.cloudsoftzone.com/blog/codeigniter-4-7-6-security-release-upgrade-guide?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · CodeIgniter
 <!-- latest:end -->
 
 <sub>This list updates itself every day.</sub> [All guides →](https://www.cloudsoftzone.com/blog?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
