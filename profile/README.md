@@ -100,12 +100,12 @@ mysql> SELECT DATABASE(), CURRENT_USER(), @@version;
 ## Latest guides
 
 <!-- latest:start -->
+- [HubSpot vs Salesforce for small businesses](https://www.cloudsoftzone.com/blog/hubspot-vs-salesforce-small-business?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
+- [Redis outage fallbacks: protect cache, sessions and queues without hiding failure](https://www.cloudsoftzone.com/blog/redis-outage-fallbacks-cache-sessions-queues?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
+- [What's new in WordPress 7.2: features and a plugin and theme compatibility checklist](https://www.cloudsoftzone.com/blog/whats-new-in-wordpress-7-2-plugin-theme-compatibility-checklist?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · WordPress
+- [Upgrade to Ubuntu 26.10: OpenSSL 4, Secure Boot and TPM checklist](https://www.cloudsoftzone.com/blog/ubuntu-26-10-upgrade-security-checklist?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [Slow MySQL queries in Laravel: diagnose the complete request before tuning](https://www.cloudsoftzone.com/blog/slow-mysql-queries-laravel-request-diagnosis?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [Ubuntu Myna: offline speech-to-text setup and limitations](https://www.cloudsoftzone.com/blog/ubuntu-myna-offline-speech-to-text?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Development
-- [Expand and contract database migrations: safe deployment with live writers](https://www.cloudsoftzone.com/blog/expand-and-contract-database-migrations-safe-deployment?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
-- [Check your DNS resolvers before the old root key is revoked (11 January 2027)](https://www.cloudsoftzone.com/blog/dns-root-key-revocation-resolver-check?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
-- [Database backup restore tests: prove recovery before an outage](https://www.cloudsoftzone.com/blog/database-backup-restore-tests-recovery-evidence?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
-- [Midjourney for business images: plans, rights and limits](https://www.cloudsoftzone.com/blog/midjourney-business-plans-rights?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
 <!-- latest:end -->
 
 <sub>This list updates itself every day.</sub> [All guides →](https://www.cloudsoftzone.com/blog?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
