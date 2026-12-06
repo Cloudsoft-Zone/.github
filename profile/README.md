@@ -100,12 +100,12 @@ mysql> SELECT DATABASE(), CURRENT_USER(), @@version;
 ## Latest guides
 
 <!-- latest:start -->
+- [GitGuardian vs Socket: secrets and dependency security](https://www.cloudsoftzone.com/blog/gitguardian-vs-socket-secrets-dependencies?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
+- [Small SaaS hosting: one VPS or multiple services?](https://www.cloudsoftzone.com/blog/small-saas-hosting-one-vps-or-multiple-services?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [Gemini 4 vs GPT-6.1 Sol, Claude Opus 5.5 and Muse Wonder](https://www.cloudsoftzone.com/blog/gemini-4-vs-gpt-6-1-claude-muse?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · AI and Automation
 - [Laravel hosting costs in 2026: build a complete SaaS operating budget](https://www.cloudsoftzone.com/blog/laravel-hosting-costs-2026-complete-operating-budget?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [HubSpot vs Salesforce for small businesses](https://www.cloudsoftzone.com/blog/hubspot-vs-salesforce-small-business?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
 - [Redis outage fallbacks: protect cache, sessions and queues without hiding failure](https://www.cloudsoftzone.com/blog/redis-outage-fallbacks-cache-sessions-queues?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
-- [What's new in WordPress 7.2: features and a plugin and theme compatibility checklist](https://www.cloudsoftzone.com/blog/whats-new-in-wordpress-7-2-plugin-theme-compatibility-checklist?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · WordPress
-- [Upgrade to Ubuntu 26.10: OpenSSL 4, Secure Boot and TPM checklist](https://www.cloudsoftzone.com/blog/ubuntu-26-10-upgrade-security-checklist?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 <!-- latest:end -->
 
 <sub>This list updates itself every day.</sub> [All guides →](https://www.cloudsoftzone.com/blog?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
