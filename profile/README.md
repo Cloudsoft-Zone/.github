@@ -100,12 +100,12 @@ mysql> SELECT DATABASE(), CURRENT_USER(), @@version;
 ## Latest guides
 
 <!-- latest:start -->
+- [AWS vs DigitalOcean vs Hetzner for a small SaaS: compare the complete deployment](https://www.cloudsoftzone.com/blog/aws-vs-digitalocean-vs-hetzner-small-saas-hosting?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
+- [How to use Office in Copilot for Word, Excel and PowerPoint](https://www.cloudsoftzone.com/blog/office-in-copilot-word-excel-powerpoint?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Business Technology
+- [Shared hosting to VPS: when Laravel and Node.js applications should move](https://www.cloudsoftzone.com/blog/shared-hosting-to-vps-laravel-node-js-migration?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [GitGuardian vs Socket: secrets and dependency security](https://www.cloudsoftzone.com/blog/gitguardian-vs-socket-secrets-dependencies?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
 - [Small SaaS hosting: one VPS or multiple services?](https://www.cloudsoftzone.com/blog/small-saas-hosting-one-vps-or-multiple-services?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [Gemini 4 vs GPT-6.1 Sol, Claude Opus 5.5 and Muse Wonder](https://www.cloudsoftzone.com/blog/gemini-4-vs-gpt-6-1-claude-muse?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · AI and Automation
-- [Laravel hosting costs in 2026: build a complete SaaS operating budget](https://www.cloudsoftzone.com/blog/laravel-hosting-costs-2026-complete-operating-budget?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
-- [HubSpot vs Salesforce for small businesses](https://www.cloudsoftzone.com/blog/hubspot-vs-salesforce-small-business?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
-- [Redis outage fallbacks: protect cache, sessions and queues without hiding failure](https://www.cloudsoftzone.com/blog/redis-outage-fallbacks-cache-sessions-queues?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 <!-- latest:end -->
 
 <sub>This list updates itself every day.</sub> [All guides →](https://www.cloudsoftzone.com/blog?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
