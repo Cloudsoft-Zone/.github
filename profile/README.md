@@ -100,12 +100,12 @@ mysql> SELECT DATABASE(), CURRENT_USER(), @@version;
 ## Latest guides
 
 <!-- latest:start -->
+- [Docker Compose vs Kubernetes for small and medium SaaS: compare operating contracts](https://www.cloudsoftzone.com/blog/docker-compose-vs-kubernetes-small-medium-saas?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
+- [Mailchimp vs Brevo: email marketing plans and limits](https://www.cloudsoftzone.com/blog/mailchimp-vs-brevo-email-marketing?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
 - [AWS vs DigitalOcean vs Hetzner for a small SaaS: compare the complete deployment](https://www.cloudsoftzone.com/blog/aws-vs-digitalocean-vs-hetzner-small-saas-hosting?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [How to use Office in Copilot for Word, Excel and PowerPoint](https://www.cloudsoftzone.com/blog/office-in-copilot-word-excel-powerpoint?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Business Technology
 - [Shared hosting to VPS: when Laravel and Node.js applications should move](https://www.cloudsoftzone.com/blog/shared-hosting-to-vps-laravel-node-js-migration?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [GitGuardian vs Socket: secrets and dependency security](https://www.cloudsoftzone.com/blog/gitguardian-vs-socket-secrets-dependencies?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
-- [Small SaaS hosting: one VPS or multiple services?](https://www.cloudsoftzone.com/blog/small-saas-hosting-one-vps-or-multiple-services?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
-- [Gemini 4 vs GPT-6.1 Sol, Claude Opus 5.5 and Muse Wonder](https://www.cloudsoftzone.com/blog/gemini-4-vs-gpt-6-1-claude-muse?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · AI and Automation
 <!-- latest:end -->
 
 <sub>This list updates itself every day.</sub> [All guides →](https://www.cloudsoftzone.com/blog?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
