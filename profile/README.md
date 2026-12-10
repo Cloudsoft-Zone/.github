@@ -100,12 +100,12 @@ mysql> SELECT DATABASE(), CURRENT_USER(), @@version;
 ## Latest guides
 
 <!-- latest:start -->
+- [Single server vs high availability: what does your SaaS actually need?](https://www.cloudsoftzone.com/blog/single-server-vs-high-availability-saas-recovery?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
+- [Password managers beyond 1Password: Dashlane and Proton Pass](https://www.cloudsoftzone.com/blog/dashlane-vs-proton-pass-business?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
 - [Reduce cloud hosting costs without weakening SaaS reliability](https://www.cloudsoftzone.com/blog/reduce-cloud-hosting-costs-without-losing-reliability?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [iPhone Duo price, Apple Pencil and who should buy it](https://www.cloudsoftzone.com/blog/iphone-duo-price-features-buying-guide?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Business Technology
 - [Docker Compose vs Kubernetes for small and medium SaaS: compare operating contracts](https://www.cloudsoftzone.com/blog/docker-compose-vs-kubernetes-small-medium-saas?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [Mailchimp vs Brevo: email marketing plans and limits](https://www.cloudsoftzone.com/blog/mailchimp-vs-brevo-email-marketing?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
-- [AWS vs DigitalOcean vs Hetzner for a small SaaS: compare the complete deployment](https://www.cloudsoftzone.com/blog/aws-vs-digitalocean-vs-hetzner-small-saas-hosting?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
-- [How to use Office in Copilot for Word, Excel and PowerPoint](https://www.cloudsoftzone.com/blog/office-in-copilot-word-excel-powerpoint?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Business Technology
 <!-- latest:end -->
 
 <sub>This list updates itself every day.</sub> [All guides →](https://www.cloudsoftzone.com/blog?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
