@@ -100,12 +100,12 @@ mysql> SELECT DATABASE(), CURRENT_USER(), @@version;
 ## Latest guides
 
 <!-- latest:start -->
+- [9 new AI tools for small businesses, sellers and developers](https://www.cloudsoftzone.com/blog/9-ai-tools-from-independent-makers-new-in-our-directory?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · AI and Automation
 - [CodeIgniter 4.7.7 security release: 13 fixes and how to upgrade](https://www.cloudsoftzone.com/blog/codeigniter-4-7-7-security-release-upgrade-guide?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · CodeIgniter
 - [VS Code vs IntelliJ IDEA in 2026: plans, AI and languages](https://www.cloudsoftzone.com/blog/vs-code-vs-intellij-idea?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
 - [Managed MySQL vs self-hosted MySQL: cost, security and recovery ownership](https://www.cloudsoftzone.com/blog/managed-mysql-vs-self-hosted-mysql-saas-operations?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 - [Running Next.js on Vite with Vinext: evaluation and migration guide](https://www.cloudsoftzone.com/blog/vinext-nextjs-on-vite-migration-guide?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · JavaScript
 - [Single server vs high availability: what does your SaaS actually need?](https://www.cloudsoftzone.com/blog/single-server-vs-high-availability-saas-recovery?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
-- [Password managers beyond 1Password: Dashlane and Proton Pass](https://www.cloudsoftzone.com/blog/dashlane-vs-proton-pass-business?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
 <!-- latest:end -->
 
 <sub>This list updates itself every day.</sub> [All guides →](https://www.cloudsoftzone.com/blog?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
