@@ -36,6 +36,21 @@
   </tr>
 </table>
 
+## Need something built or fixed?
+
+We build and repair software for founders and small businesses.
+
+- **Laravel and PHP:** [repair, upgrades and modernisation](https://www.cloudsoftzone.com/services/laravel-php-development?utm_source=github&utm_medium=profile&utm_campaign=org-readme) of slow, outdated or unfinished applications
+- **New applications:** [custom web applications](https://www.cloudsoftzone.com/services/custom-web-application-development?utm_source=github&utm_medium=profile&utm_campaign=org-readme), [SaaS and ERP systems](https://www.cloudsoftzone.com/services/saas-erp-development?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
+- **Frontend:** [React and Next.js](https://www.cloudsoftzone.com/services/react-nextjs-frontend-development?utm_source=github&utm_medium=profile&utm_campaign=org-readme) interfaces and public websites
+- **Integrations:** [APIs](https://www.cloudsoftzone.com/services/api-development-integration?utm_source=github&utm_medium=profile&utm_campaign=org-readme) and [workflow automation](https://www.cloudsoftzone.com/services/ai-business-process-automation?utm_source=github&utm_medium=profile&utm_campaign=org-readme) between the systems you already use
+- **WordPress:** [sites, themes, plugins and WooCommerce](https://www.cloudsoftzone.com/services/wordpress-woocommerce-development?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
+- **Servers and support:** [deployment](https://www.cloudsoftzone.com/services/server-deployment-cloud-setup?utm_source=github&utm_medium=profile&utm_campaign=org-readme) and [ongoing maintenance](https://www.cloudsoftzone.com/services/application-maintenance-support?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
+
+**How it works:** talk it through, agree the scope, review the changes in your own repository as we build, then get the code and release notes.
+
+**[Discuss your project →](https://www.cloudsoftzone.com/contact?topic=services&utm_source=github&utm_medium=profile&utm_campaign=org-readme#contact-form)**
+
 ## Quick answers
 
 Short versions of the guides developers open most. Each links to the full walk-through.
@@ -79,14 +94,14 @@ Node.js strips the types and runs the file. Enums, decorators and path aliases a
 
 [Full guide: type stripping vs tsx vs tsc, and which to pick →](https://www.cloudsoftzone.com/blog/run-typescript-in-node-js-type-stripping-vs-tsx-vs-tsc?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
 
-### Is my Laravel app ready for PHP 8.5?
+### Is my Laravel app ready for PHP 8.6?
 
 ```console
-$ composer why-not php 8.5.0     # packages whose constraints exclude 8.5
+$ composer why-not php 8.6.0     # packages whose constraints exclude 8.6
 $ composer outdated --direct     # direct dependencies with newer releases
 ```
 
-[Full guide: compatibility, deprecations and tests →](https://www.cloudsoftzone.com/blog/upgrade-laravel-app-to-php-8-5-compatibility-test-plan?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
+[Full guide: compatibility, deprecations and tests →](https://www.cloudsoftzone.com/blog/upgrade-laravel-app-to-php-8-6-compatibility-test-plan?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
 
 ### Connect to MySQL from the command line
 
@@ -116,24 +131,11 @@ mysql> SELECT DATABASE(), CURRENT_USER(), @@version;
 
 **Tools:** [AI tools](https://www.cloudsoftzone.com/tools/category/ai-tools?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · [Developer tools](https://www.cloudsoftzone.com/tools/category/developer-tools?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · [SaaS](https://www.cloudsoftzone.com/tools/category/saas?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · [Hosting and cloud](https://www.cloudsoftzone.com/tools/category/hosting-and-cloud?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · [Security](https://www.cloudsoftzone.com/tools/category/security?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · [Productivity](https://www.cloudsoftzone.com/tools/category/productivity?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · [Agencies](https://www.cloudsoftzone.com/tools/category/agencies?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
 
-## Work with us
+## Is your product missing?
 
-<table>
-  <tr>
-    <td valign="top">
-      <b>Is your product missing?</b><br>
-      We list software, tools and technology services that are useful to developers, founders and small businesses. Listings are written by our editors from your public website.<br>
-      <a href="https://www.cloudsoftzone.com/submit-listing?utm_source=github&utm_medium=profile&utm_campaign=org-readme"><b>Submit a listing →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>Need something built?</b><br>
-      Tell us what you are trying to ship: a new web application, an old one that needs modernising, an integration between systems, or an AI workflow.<br>
-      <a href="https://www.cloudsoftzone.com/services?utm_source=github&utm_medium=profile&utm_campaign=org-readme"><b>Services →</b></a> &nbsp; <a href="https://www.cloudsoftzone.com/contact?utm_source=github&utm_medium=profile&utm_campaign=org-readme"><b>Contact →</b></a>
-    </td>
-  </tr>
-</table>
+We list software, tools and technology services that are useful to developers, founders and small businesses. Listings are written by our editors from your public website.
+
+[Submit a listing →](https://www.cloudsoftzone.com/submit-listing?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
 
 <p align="center">
   <a href="https://linkedin.com/company/cloudsoftzone">LinkedIn</a> ·
