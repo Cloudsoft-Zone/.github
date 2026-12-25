@@ -115,12 +115,12 @@ mysql> SELECT DATABASE(), CURRENT_USER(), @@version;
 ## Latest guides
 
 <!-- latest:start -->
+- [TypeScript 7.1: what's new, what breaks and how to upgrade from 7.0](https://www.cloudsoftzone.com/blog/typescript-7-1-whats-new-upgrade-from-7-0?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · JavaScript
 - [6 new hosting and cloud services for small teams](https://www.cloudsoftzone.com/blog/6-new-hosting-and-cloud-services-for-small-teams?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · SaaS and Cloud
 - [Fix MySQL ERROR 1785: 'Statement violates GTID consistency'](https://www.cloudsoftzone.com/blog/mysql-statement-violates-gtid-consistency-error-1785-fix?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · MySQL
 - [9 new AI tools for small businesses, sellers and developers](https://www.cloudsoftzone.com/blog/9-ai-tools-from-independent-makers-new-in-our-directory?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · AI and Automation
 - [CodeIgniter 4.7.7 security release: 13 fixes and how to upgrade](https://www.cloudsoftzone.com/blog/codeigniter-4-7-7-security-release-upgrade-guide?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · CodeIgniter
 - [VS Code vs IntelliJ IDEA in 2026: plans, AI and languages](https://www.cloudsoftzone.com/blog/vs-code-vs-intellij-idea?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · Reviews
-- [Managed MySQL vs self-hosted MySQL: cost, security and recovery ownership](https://www.cloudsoftzone.com/blog/managed-mysql-vs-self-hosted-mysql-saas-operations?utm_source=github&utm_medium=profile&utm_campaign=org-readme) · DevOps
 <!-- latest:end -->
 
 <sub>This list updates itself every day.</sub> [All guides →](https://www.cloudsoftzone.com/blog?utm_source=github&utm_medium=profile&utm_campaign=org-readme)
